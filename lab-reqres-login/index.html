@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <title>Laboratorio Reqres - Login y Usuarios</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<h1>Laboratorio: Consumo de API Reqres.in</h1>
+
+<!-- Sección de Login -->
+<section id="login-section">
+    <h2>Login</h2>
+
+    <!-- Formulario de login -->
+    <form id="login-form">
+        <div>
+            <label for="email">Email:</label>
+            <input id="email" type="email" required value="eve.holt@reqres.in" />
+        </div>
+
+        <div>
+            <label for="password">Password:</label>
+            <input id="password" type="password" required value="cityslicka" />
+        </div>
+
+        <button type="submit">Iniciar sesión</button>
+    </form>
+
+    <!-- Mensajes de error/éxito -->
+    <p id="login-message"></p>
+</section>
+
+<!-- Sección de usuarios - solo visible si hay token -->
+<section id="users-section">
+    <h2>Usuarios (solo si estás autenticado)</h2>
+
+    <!-- Botón para cargar usuarios -->
+    <button id="load-users-btn" disabled>Cargar usuarios</button>
+
+    <!-- Contenedor donde aparecerán los usuarios -->
+    <div id="users-container"></div>
+</section>
+
+<script src="app.js"></script>
+</body>
+</html>
